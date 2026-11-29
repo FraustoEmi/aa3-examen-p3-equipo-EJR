@@ -1,0 +1,5 @@
+modelo,version,parametros,kb,ms,sensibilidad,especificidad,auc,cumple,elegido
+Intento 0,float32,13057,56.8,0.0457,0.9928,0.9966,0.999,False,False
+Optuna #26,float32,993,7.3,0.0224,0.988,0.9966,0.9986,True,True
+Optuna #26,INT8 dinámica,993,7.5,0.102,0.988,0.9966,0.9987,True,False
+Optuna #26,INT8 estática,993,10.0,0.0314,0.988,0.9966,0.9986,True,False
