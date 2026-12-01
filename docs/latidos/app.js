@@ -23,6 +23,7 @@ $("btnCargar").onclick = async () => {
   } catch (e) { $("estadoModelo").textContent = "Error: " + e.message; }
 };
 
+
 const tensor = (latido) => new ort.Tensor("float32", Float32Array.from(latido), [1, latido.length, 1]);
 
 async function probabilidad(latido) {
@@ -45,6 +46,7 @@ $("btnAzar").onclick = async () => {
   $("resultado").className = "resultado " + (anormal ? "alerta" : "ok");
   $("resultado").textContent = `Latido #${i}: ${anormal ? "ANORMAL, revisar" : "normal"} · P = ${p.toFixed(3)} · real: ${real ? "anormal" : "normal"} ${anormal === !!real ? "✔" : "✖"} · ${ms.toFixed(1)} ms`;
 };
+
 
 $("btnTodos").onclick = async () => {
   $("btnTodos").disabled = true;
