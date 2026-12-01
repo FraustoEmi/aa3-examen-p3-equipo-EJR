@@ -20,3 +20,4 @@ Examen del Parcial III de IN1042 (Aprendizaje Automático III).
 |---|---|---|
 | 1 - CardioRitmo Wearable | `ecg/problema1_ecg.ipynb` | Optuna #26: Conv1D de 2 bloques, 8 filtros, kernel 7 (993 parámetros). Al celular va la float32. |
 | 2 - TrasladoSeguro | `taxi/problema2_taxi.ipynb` | Q-learning con 5,000 episodios. |
+
